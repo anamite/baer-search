@@ -1,0 +1,7 @@
+{
+  "name": "Writer",
+  "description": "Rewrite, fix or translate selected text with your prompts. Review a word-level diff, then accept and paste back.",
+  "version": "2.0.0",
+  "icon": "pen",
+  "color": "#7c6cff"
+}

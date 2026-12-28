@@ -1,0 +1,10 @@
+{
+  "name": "Apps",
+  "description": "Search and launch installed apps (desktop and Store apps) and common Windows Settings pages.",
+  "version": "1.0.0",
+  "icon": "bolt",
+  "color": "#22c55e",
+  "settings": [
+    {"key": "settings_pages", "label": "Include Windows Settings pages (Bluetooth, Display, Wi-Fi, …)", "type": "toggle", "default": true}
+  ]
+}

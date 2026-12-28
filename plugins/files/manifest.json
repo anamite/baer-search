@@ -1,0 +1,12 @@
+{
+  "name": "Files & folders",
+  "description": "Open any file or folder by path (/open, with Tab completion), pin favourites to the launcher, and open web addresses.",
+  "version": "1.0.0",
+  "icon": "folder",
+  "color": "#e9a23b",
+  "settings": [
+    {"key": "show_hidden", "label": "Show hidden files in path completion", "type": "toggle", "default": false},
+    {"key": "search_url", "label": "Web search URL (/web)", "type": "text", "default": "https://www.google.com/search?q=", "description": "Your query is appended to this URL."},
+    {"key": "google_suggest", "label": "Live Google suggestions in /g", "type": "toggle", "default": true, "description": "While you type after /g, what you typed is sent to Google's autocomplete (after a short pause)."}
+  ]
+}

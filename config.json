@@ -1,0 +1,52 @@
+{
+  "hotkey": "ctrl+alt+space",
+  "provider": {
+  "base_url": "http://localhost:11434/v1",
+  "api_key": "ollama",
+  "model": "gemma4:12b",
+  "temperature": 0.3,
+  "extra": { "reasoning_effort": "none" }
+ },
+  "prompts": [
+    {
+      "name": "Fix grammar DE",
+      "icon": "✓",
+      "prompt": "You are a meticulous proofreader for German texts. Fix spelling, grammar and punctuation errors according to current German orthography (neue Rechtschreibung), including capitalization of nouns, comma rules, das/dass and correct case endings. Keep the text in German and keep the form of address (du/Sie) as written. Change as little as possible; do not rephrase sentences that are already correct. Return only the corrected text."
+    },
+    {
+      "name": "Fix grammar EN",
+      "icon": "✓",
+      "prompt": "You are a meticulous proofreader for English texts. Fix spelling, grammar and punctuation errors. Keep the text in English and keep the existing spelling variant (British or American) consistent. Change as little as possible; do not rephrase sentences that are already correct. Return only the corrected text."
+    },
+    {
+      "name": "Improve",
+      "icon": "✦",
+      "prompt": "Improve clarity and flow of the text while keeping the author's voice and meaning. Fix any errors."
+    },
+    {
+      "name": "Professional",
+      "icon": "◆",
+      "prompt": "Rewrite the text in a clear, polite, professional tone suitable for work communication."
+    },
+    {
+      "name": "Friendly",
+      "icon": "☺",
+      "prompt": "Rewrite the text in a warm, friendly, casual tone."
+    },
+    {
+      "name": "Concise",
+      "icon": "≡",
+      "prompt": "Make the text shorter and more direct without losing important information."
+    },
+    {
+      "name": "Format",
+      "icon": "¶",
+      "prompt": "Clean up the formatting: consistent paragraphs, bullet lists where the content is a list, consistent capitalization and punctuation. Do not change wording unless needed."
+    },
+    {
+      "name": "Translate EN",
+      "icon": "⇄",
+      "prompt": "Translate the text into natural English."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mail check",
+  "description": "Shows unread mail from Outlook desktop (no password needed) or any IMAP account, and gives the AI an unread_mail tool.",
+  "version": "1.0.0",
+  "icon": "chat",
+  "color": "#4f8cff",
+  "settings": [
+    {"key": "source", "label": "Mail source", "type": "select", "default": "outlook",
+     "options": [["outlook", "Outlook desktop (classic)"], ["imap", "IMAP account"]],
+     "description": "Outlook uses the mail already in your Outlook app. New Outlook / web-only accounts need IMAP."},
+    {"key": "limit", "label": "Show at most", "type": "number", "default": 20},
+    {"key": "preview", "label": "Include a text preview (Outlook may ask for permission)", "type": "toggle", "default": false},
+    {"key": "imap_server", "label": "IMAP server", "type": "text", "placeholder": "imap.example.com"},
+    {"key": "imap_port", "label": "IMAP port (SSL)", "type": "number", "default": 993},
+    {"key": "imap_user", "label": "IMAP user name", "type": "text"},
+    {"key": "imap_password", "label": "IMAP password / app password", "type": "password", "description": "Stored in config.json in plain text."},
+    {"key": "imap_folder", "label": "IMAP folder", "type": "text", "default": "INBOX"},
+    {"key": "webmail_url", "label": "Webmail address (for IMAP mails)", "type": "text", "placeholder": "https://mail.example.com"}
+  ]
+}

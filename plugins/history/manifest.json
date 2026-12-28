@@ -1,0 +1,7 @@
+{
+  "name": "History",
+  "description": "Log of your AI requests with model, tokens, timing and what you did with the answer. Stored locally in history.jsonl.",
+  "version": "1.0.0",
+  "icon": "clock",
+  "color": "#14b8a6"
+}

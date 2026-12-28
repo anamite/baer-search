@@ -1,0 +1,7 @@
+{
+  "name": "Notes",
+  "description": "Rich-text notes with checklists, images (paste or drop), links and search. Quick capture with /note.",
+  "version": "1.0.0",
+  "icon": "note",
+  "color": "#ec4899"
+}

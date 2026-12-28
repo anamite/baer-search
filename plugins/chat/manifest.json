@@ -1,0 +1,10 @@
+{
+  "name": "AI Chat",
+  "description": "Quick multi-turn chat with your AI provider. Press Tab in the launcher to ask what you typed.",
+  "version": "1.0.0",
+  "icon": "chat",
+  "color": "#4f8cff",
+  "settings": [
+    {"key": "system", "label": "System prompt", "type": "textarea", "default": "You are a helpful, concise assistant. Use Markdown (lists, code blocks, tables) when it helps.", "rows": 3}
+  ]
+}

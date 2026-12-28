@@ -1,0 +1,13 @@
+{
+  "name": "Tasks",
+  "description": "To-do lists with optional descriptions, reminders (with Windows notifications), repeats and links to notes. /todo and /remind from the launcher.",
+  "version": "1.0.0",
+  "icon": "check",
+  "color": "#3fb950",
+  "autoload": true,
+  "settings": [
+    {"key": "default_hour", "label": "Time for date-only reminders (hour)", "type": "number", "default": 9,
+     "description": "“remind me tomorrow” without a time uses this hour."},
+    {"key": "notify_missed", "label": "Tell me about reminders I missed while the PC was off", "type": "toggle", "default": true}
+  ]
+}

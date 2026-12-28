@@ -1,0 +1,18 @@
+{
+  "name": "Calendar",
+  "description": "Your Outlook calendar (classic Outlook desktop, no password): next meeting on the launcher home, /cal for the week, Join links for Teams/Zoom, optional meeting alerts.",
+  "version": "1.0.0",
+  "icon": "clock",
+  "color": "#3794ff",
+  "autoload": true,
+  "settings": [
+    {"key": "refresh_min", "label": "Refresh every (minutes)", "type": "number", "default": 5,
+     "description": "Only while Outlook is running. Bär never starts Outlook in the background for this."},
+    {"key": "days", "label": "Days to show", "type": "number", "default": 7},
+    {"key": "alert_min", "label": "Notify me before meetings (minutes, 0 = off)", "type": "number", "default": 0,
+     "description": "Outlook has its own reminders; turn this on if you prefer Bär's."},
+    {"key": "scan_body", "label": "Look for Teams/Zoom links in the meeting text", "type": "toggle", "default": true,
+     "description": "If Outlook asks for permission when Bär reads meetings, turn this off."},
+    {"key": "hide_free", "label": "Hide events marked as Free", "type": "toggle", "default": false}
+  ]
+}

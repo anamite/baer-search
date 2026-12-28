@@ -1,0 +1,15 @@
+{
+  "name": "API status",
+  "description": "Checks your web endpoints (status code, response time, optional JSON field) in parallel. Also gives the AI a check_endpoints tool. A template for your own API plugins.",
+  "version": "1.0.0",
+  "icon": "bolt",
+  "color": "#14b8a6",
+  "settings": [
+    {"key": "endpoints", "label": "Endpoints", "type": "textarea", "rows": 5,
+     "default": "GitHub API | https://api.github.com\nOllama (local) | http://localhost:11434/api/version | version",
+     "description": "One per line: Name | URL | optional JSON field to show (e.g. status or data.version)"},
+    {"key": "timeout", "label": "Timeout (seconds)", "type": "number", "default": 8},
+    {"key": "header", "label": "Extra request header (optional)", "type": "text", "placeholder": "Authorization: Bearer …",
+     "description": "Sent with every request. Stored in config.json in plain text."}
+  ]
+}

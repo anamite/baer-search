@@ -1,0 +1,29 @@
+.wr{padding:10px 14px 12px}
+.wr section{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+.wr .src{flex:1;min-height:90px}
+.wr .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:4px}
+.wr .chip{display:flex;align-items:center;gap:8px;background:var(--s2);border:1px solid transparent;border-radius:var(--r-sm);padding:5px 8px;text-align:left;min-width:0;color:var(--strong)}
+.wr .chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wr .chip:hover{background:var(--s3)}
+.wr .chip:active{border-color:var(--acc)}
+.wr .chip b{width:18px;flex:none;display:grid;place-items:center;font-weight:600;color:var(--muted)}
+.wr .chip em{margin-left:auto;font-style:normal;font-size:10.5px;color:var(--faint);font-family:var(--mono)}
+.wr .ask{display:flex;gap:8px;align-items:flex-end}
+.wr .ask textarea{min-height:34px;max-height:120px}
+.wr .ask .btn{height:34px}
+
+.wr .rhead{display:flex;align-items:center;gap:10px}
+.wr .rhead .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45%}
+.wr .stats{font-size:12px;color:var(--muted)}
+.wr .stats .a{color:var(--ok);font-weight:600}
+.wr .box{flex:1;min-height:0;overflow:auto;background:var(--side);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 14px;white-space:pre-wrap;word-wrap:break-word;user-select:text;font-size:14px;line-height:1.65}
+.wr .resText{flex:1;min-height:0;font-size:14px;line-height:1.65;padding:12px 14px}
+.wr .hunk{border-radius:2px;cursor:pointer;transition:background .1s}
+.wr .hunk .del{color:var(--del);background:var(--delbg);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--del) 70%,transparent);border-radius:3px}
+.wr .hunk .ins{color:var(--ins);background:var(--insbg);border-radius:3px}
+.wr .hunk:hover{outline:1px dashed var(--faint);outline-offset:1px}
+.wr .hunk.off .ins{color:var(--muted);background:none;text-decoration:line-through;opacity:.55}
+.wr .hunk.off .del{color:var(--text);background:var(--s2);text-decoration:none}
+.wr .hunkActions{display:flex;gap:8px;align-items:center}
+.wr .followup{display:flex;gap:8px}
+.wr .followup .btn{width:32px;height:auto;font-size:15px}

@@ -1,0 +1,22 @@
+.mem{flex:1;min-height:0;overflow:auto}
+.mem-off{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-left:2px solid var(--warn);padding:6px 10px;border-radius:var(--r-sm)}
+.mem-off span{flex:1}
+.mem-off svg.i{color:var(--warn);width:14px;height:14px}
+.mem-add{display:flex;gap:6px}
+.mem-add input{height:26px}
+.mem-list,.mem-acts{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r)}
+.mem-row{display:flex;align-items:center;gap:8px;padding:2px 4px 2px 2px;border-top:1px solid var(--line)}
+.mem-row:first-child{border-top:0}
+.mem-row:hover{background:var(--hover)}
+.mem-text{border-color:transparent!important;background:none!important;font-size:12.5px;color:var(--strong)!important}
+.mem-text:focus{border-color:var(--acc)!important;background:var(--input)!important}
+.mem-ts{font-size:11.5px;white-space:nowrap}
+.mem-row .ib{width:24px;height:22px;opacity:0}
+.mem-row:hover .ib,.mem-row .ib:focus-visible{opacity:1}
+.mem-row .ib svg.i{width:13px;height:13px}
+.mem-act{display:flex;gap:10px;padding:3px 10px;font-size:12.5px;color:var(--faint);border-top:1px solid var(--line)}
+.mem-act:first-child{border-top:0}
+.mem-act.seen{color:var(--text)}
+.mem-act .mono{font-size:11.5px;white-space:nowrap;min-width:88px}
+.mem-empty{padding:10px 12px;font-size:12.5px}
+.mem .label .btn{text-transform:none;letter-spacing:0;font-weight:400;margin-left:auto}

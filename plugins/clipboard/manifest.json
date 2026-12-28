@@ -1,0 +1,21 @@
+{
+  "name": "Clipboard",
+  "description": "Clipboard history: the text, images and files you copy, kept for a long time, searchable, with pins. Stored only on this PC.",
+  "version": "1.0.0",
+  "icon": "clipboard",
+  "color": "#c586c0",
+  "autoload": true,
+  "hotkey_setting": "hotkey",
+  "settings": [
+    {"key": "hotkey", "label": "Hotkey", "type": "text", "default": "win+alt+v",
+     "description": "Opens clipboard history from anywhere. Win+V belongs to Windows; to use it for Bär, open Clipboard history → Ctrl K → Take over Win+V."},
+    {"key": "record", "label": "Record what I copy", "type": "toggle", "default": true},
+    {"key": "max_entries", "label": "Keep the newest (entries)", "type": "number", "default": 2000,
+     "description": "Pinned entries are always kept and don't count."},
+    {"key": "keep_images", "label": "Keep images", "type": "toggle", "default": true},
+    {"key": "max_image_mb", "label": "Skip images larger than (MB)", "type": "number", "default": 20},
+    {"key": "max_text_kb", "label": "Skip text larger than (KB)", "type": "number", "default": 1024},
+    {"key": "ignore_apps", "label": "Never record from these programs", "type": "text", "default": "KeePass.exe, KeePassXC.exe, 1Password.exe, Bitwarden.exe",
+     "description": "Comma-separated. Password managers that mark their copies as private are skipped anyway, like in Windows clipboard history."}
+  ]
+}

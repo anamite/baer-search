@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="__THEME__" style="--acc:__ACCENT__">
+<head>
+<meta charset="utf-8">
+<title>Bär</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="shell">
+  <!-- No title bar: the search box is the top of the window. Views swap it for a header of the same height. -->
+  <header class="top">
+    <div class="search" id="searchBar">
+      <span class="brand pywebview-drag-region" id="searchIco" title="Bär · drag to move"></span>
+      <input id="q" autocomplete="off" spellcheck="false" placeholder="Ask Bär: search, calculate, / for commands…">
+      <button class="askai" id="askBtn"></button>
+    </div>
+    <div class="vhead pywebview-drag-region" id="vhead" hidden>
+      <button class="ib" id="backBtn" title="Back (Esc)"></button>
+      <div class="crumb pywebview-drag-region" id="crumb"></div>
+      <span class="mini-bear" id="aiBear" title="Working…" hidden></span>
+      <div class="pill" id="status" hidden></div>
+      <div class="grow pywebview-drag-region"></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="view on" id="launcher">
+      <div class="results" id="results"></div>
+    </section>
+    <section class="view" id="host"></section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-left pywebview-drag-region" id="footLeft"></div>
+    <div class="foot-actions" id="footActions"></div>
+    <span class="fsep"></span>
+    <button class="ib" id="settingsBtn" title="Settings (Ctrl ,)"></button>
+  </footer>
+</div>
+<div class="menu" id="menu" hidden></div>
+<div class="toast" id="toast"></div>
+<script>//__JS__</script>
+</body>
+</html>

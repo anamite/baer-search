@@ -1,0 +1,11 @@
+{
+  "name": "Calculator",
+  "description": "Type maths straight into the launcher: 23*1.19, 15% of 80, sqrt(2), 5 km in mi, 72 f in c, 255 in hex.",
+  "version": "1.0.0",
+  "icon": "calc",
+  "color": "#f59e0b",
+  "settings": [
+    {"key": "decimal_comma", "label": "Accept comma as decimal separator (3,5 = 3.5)", "type": "toggle", "default": false},
+    {"key": "precision", "label": "Significant digits", "type": "number", "default": 12, "description": "Results are rounded to this many significant digits."}
+  ]
+}

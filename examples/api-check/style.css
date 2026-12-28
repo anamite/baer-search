@@ -1,0 +1,5 @@
+.apiv{overflow:auto}
+.apis{display:flex;flex-direction:column}
+.api{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:7px 4px}
+.api code{font-size:12px;background:var(--s2);border-radius:var(--r-xs);padding:1px 6px;max-width:30%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.api .mono{font-size:12px;white-space:nowrap}

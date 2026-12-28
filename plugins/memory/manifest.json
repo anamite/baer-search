@@ -1,0 +1,7 @@
+{
+  "name": "AI memory",
+  "description": "See and edit what AI Chat remembers about you, and the recent actions it sees. Turn memory on in Settings → AI provider → Experimental.",
+  "version": "1.0.0",
+  "icon": "chip",
+  "color": "#4fc1ff"
+}
